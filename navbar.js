@@ -13,6 +13,16 @@
     var active = activeLink(); if (!active || !indicator) return;
     links.forEach(function (link) { if (link === active) link.setAttribute("aria-current", "page"); else link.removeAttribute("aria-current"); });
     indicator.style.left = active.offsetLeft + "px"; indicator.style.width = active.offsetWidth + "px"; indicator.style.top = active.offsetTop + "px"; indicator.style.height = active.offsetHeight + "px";
+    centerActiveOnMobile(active);
+  }
+  // On phones the links row scrolls sideways; keep the active link centred in it.
+  var mobileQuery = window.matchMedia("(max-width: 600px)");
+  var strip = nav.querySelector(".ahnav-links");
+  function centerActiveOnMobile(active) {
+    if (!mobileQuery.matches || !strip || strip.scrollWidth <= strip.clientWidth) return;
+    var s = strip.getBoundingClientRect(), a = active.getBoundingClientRect();
+    var delta = (a.left + a.width / 2) - (s.left + s.width / 2);
+    if (Math.abs(delta) > 1) strip.scrollBy({ left: delta, behavior: "smooth" });
   }
   function syncLanguageControl() {
     var language = i18n.getLanguage();
