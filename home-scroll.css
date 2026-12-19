@@ -1,0 +1,5 @@
+/* Home: scroll-scrubbed hero (desktop pins the hero, small screens animate it as it scrolls away) */
+#home.hx-pin{display:block;height:230vh;min-height:0;padding:0;overflow:clip}
+#home.hx-pin .wrap.hero{position:sticky;top:0;height:100vh;height:100svh;padding-top:84px;align-content:center;align-items:center}
+#home .hcol,#home .pf,#home .hcol>*{will-change:transform,opacity}
+#home .hero{transform-style:flat}

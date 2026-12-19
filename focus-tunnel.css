@@ -1,0 +1,78 @@
+/* ==========================================================
+   Focus — Warp Tunnel
+   القسم ده بيستخدم متغيرات الموقع (--bg --ink --mute --c1 --c2 --g1 --g2 --star)
+   فبيشتغل مع dark / light و عربي / إنجليزي.
+   من غير JS بيظهر كـ grid عادي (fallback)، والـ JS بيضيف .ft-live لتفعيل النفق.
+   ========================================================== */
+
+.sec.ft{display:block;min-height:0;padding:0;position:relative}
+
+/* ---------- fallback (static grid) ---------- */
+.ft-stage{width:min(1040px,calc(100% - 32px));margin:0 auto;padding:110px 0 70px}
+.ft-warp,.ft-vig,.ft-depth,.ft-cue{display:none}
+.ft-h{margin:0 0 28px;font:italic 800 clamp(38px,6vw,68px)/1.05 "Playfair Display","Bodoni Moda",Didot,Georgia,serif}
+.ft-w{display:inline-block;padding:0 .12em .08em 0;background:linear-gradient(100deg,var(--g1),var(--g2));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.ft-world{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.ft-card{padding:18px;min-width:0}
+.ft-card h3{font:600 17px/1.3 "JetBrains Mono",monospace;margin:0 0 10px;color:var(--ink)}
+.ft-card p{margin:0 0 14px;color:var(--mute);font-size:14px;line-height:1.55}
+html[lang="ar"] .ft-h,html[lang="ar"] .ft-w{font-family:"IBM Plex Sans Arabic",sans-serif;font-style:normal;letter-spacing:0}
+html[lang="ar"] .ft-h{line-height:1.3}
+html[lang="ar"] .ft-world{direction:rtl}
+@media(max-width:900px){.ft-world{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.ft-world{grid-template-columns:1fr}}
+
+/* ---------- live (tunnel) ---------- */
+.ft.ft-live{height:560vh}
+.ft-live .ft-stage{
+  position:sticky;top:0;width:auto;height:100vh;margin:0;padding:0;
+  overflow:hidden;z-index:1;
+}
+.ft-live .ft-warp{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.ft-live .ft-vig{
+  display:block;position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse at center,transparent 50%,color-mix(in srgb,var(--bg) 80%,transparent) 100%);
+}
+
+/* intro */
+.ft-live .ft-intro{
+  position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;text-align:center;gap:6px;
+  padding:0 24px;pointer-events:none;
+}
+.ft-live .ft-intro .tag{margin-bottom:22px}
+.ft-live .ft-h{margin:0;max-width:14ch;font-size:clamp(40px,7.6vw,118px);line-height:1.02;letter-spacing:-.025em}
+html[lang="ar"] .ft-live .ft-h{max-width:12em;line-height:1.25;letter-spacing:0}
+.ft-live .ft-w{will-change:transform,opacity,filter}
+.ft-live .ft-cue{
+  display:block;margin:26px 0 0;color:var(--mute);font:12px "JetBrains Mono",monospace;
+  letter-spacing:.04em;animation:ftblink 2.2s ease-in-out infinite;
+}
+@keyframes ftblink{50%{opacity:.3}}
+
+/* 3D world */
+.ft-live .ft-world{
+  display:block;position:absolute;inset:0;z-index:2;
+  perspective:900px;perspective-origin:50% 50%;
+}
+.ft-live .ft-card{
+  position:absolute;left:50%;top:50%;
+  width:clamp(280px,32vw,440px);padding:26px;
+  box-shadow:0 0 0 1px color-mix(in srgb,var(--c2) 8%,transparent),0 0 90px -24px var(--c1);
+  will-change:transform,opacity;backface-visibility:hidden;
+}
+.ft-live .focus-top{margin-bottom:18px}
+.ft-live .ft-card h3{font-size:clamp(18px,1.7vw,24px);margin-bottom:12px}
+.ft-live .ft-card p{font-size:14.5px;line-height:1.7;margin-bottom:18px}
+
+/* depth gauge */
+.ft-live .ft-depth{
+  display:block;position:absolute;z-index:4;inset-inline-end:clamp(14px,3vw,40px);top:50%;transform:translateY(-50%);
+  width:2px;height:min(36vh,260px);background:var(--line);border-radius:2px;overflow:hidden;
+}
+.ft-depth i{display:block;width:100%;height:100%;transform-origin:top;transform:scaleY(0);background:linear-gradient(var(--c2),var(--c1))}
+
+@media(max-width:640px){
+  .ft-live .ft-card{width:82vw;padding:20px}
+  .ft-live .ft-depth{display:none}
+}

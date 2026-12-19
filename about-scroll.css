@@ -1,0 +1,15 @@
+/* About: "Zoom-through" scroll animation (heading zooms down into place, copy curtains up, JSON card flies in on a neon grid floor).
+   Desktop pins the section; small screens play the same animation as it scrolls into view.
+   No text nodes are touched, so the i18n swap keeps working. */
+.ab-floor{display:none}
+#about.ab-pin{display:block;height:370vh;min-height:0;padding:0}
+#about.ab-pin>.ab-floor{display:block;position:sticky;top:0;height:100vh;height:100svh;margin-bottom:-100vh;margin-bottom:-100svh;overflow:hidden;pointer-events:none;z-index:0}
+.ab-floor i{position:absolute;left:-30%;right:-30%;bottom:0;height:60%;opacity:var(--fo,0);
+  background-image:linear-gradient(color-mix(in srgb,var(--c2) 45%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--g2) 42%,transparent) 1px,transparent 1px);
+  background-size:64px 64px;background-position:0 var(--fy,0px),0 0;
+  transform:perspective(420px) rotateX(64deg);transform-origin:bottom;
+  -webkit-mask-image:linear-gradient(to top,#000,transparent 85%);mask-image:linear-gradient(to top,#000,transparent 85%)}
+body.js-motion .sec#about.ab-pin .wrap{position:sticky;top:0;z-index:1;height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:84px;opacity:1;translate:none;transition:none}
+#about.ab-pin .tag{align-self:flex-start}
+#about.ab-pin h2{align-self:flex-start;position:relative;z-index:3}
+#about .tag,#about h2,#about .about-copy p,#about .json{will-change:transform,opacity}

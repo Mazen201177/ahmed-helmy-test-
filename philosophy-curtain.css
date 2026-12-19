@@ -1,0 +1,13 @@
+/* Philosophy: scroll-scrubbed curtain reveal (replaces the generic fade-in for this section) */
+.js-motion #philosophy.sec{display:block;height:340vh;min-height:0;padding:0}
+body.js-motion .sec#philosophy .wrap.philosophy-wrap{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:72px;opacity:1;translate:none;transition:none}
+.js-motion #philosophy .tag{align-self:flex-start}
+.js-motion #philosophy .section-index{display:block;margin-bottom:6px}
+.js-motion #philosophy .philosophy-copy{border-left:0;border-right:0}
+.js-motion #philosophy .philosophy-copy::after{content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:1px;background:var(--line);transform:scaleY(var(--vl,0));transform-origin:top}
+@media(prefers-reduced-motion:reduce){
+  .js-motion #philosophy.sec{display:flex;align-items:center;height:auto;min-height:100vh;padding:110px 0 70px}
+  body.js-motion .sec#philosophy .wrap.philosophy-wrap{position:static;height:auto;display:block;padding-top:0}
+  .js-motion #philosophy .philosophy-copy::after{transform:none}
+}
+@media(max-width:700px){body.js-motion .sec#philosophy .wrap.philosophy-wrap{padding-top:128px}}

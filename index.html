@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ahmed Helmy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,700;1,800&family=JetBrains+Mono:wght@400;600&display=swap">
+
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="navbar.css">
+<link rel="stylesheet" href="portfolio.css">
+<link rel="stylesheet" href="focus-tunnel.css">
+<link rel="stylesheet" href="stack-layers.css">
+<link rel="stylesheet" href="philosophy-curtain.css">
+<link rel="stylesheet" href="home-scroll.css">
+<link rel="stylesheet" href="about-scroll.css">
+<link rel="stylesheet" href="journey-scroll.css">
+<link rel="stylesheet" href="now-kinetic.css">
+<link rel="stylesheet" href="github-tunnel.css">
+<link rel="stylesheet" href="contact.css">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="bg"></div><div class="stars"></div><div class="stars b"></div><div id="bar"></div>
+<!-- OLD NAVBAR
+<nav aria-label="Sections"><b>&lt;AH/&gt;</b><a href="#home" class="on">home</a><a href="#about">about</a><a href="#skills">skills</a><a href="#work">work</a><a href="#contact">contact</a><button id="th" type="button" aria-label="Toggle theme">◐</button></nav>
+-->
+<nav class="ahnav" aria-label="Main" dir="ltr">
+  <a class="ahnav-logo" href="#home" aria-label="Ahmed Helmy home">&lt;AH/&gt;</a>
+  <div class="ahnav-links"><span class="ahnav-indicator" aria-hidden="true"></span>
+    <a class="ahnav-link on" href="#home" data-ahnav-label="home" aria-current="page">home</a><a class="ahnav-link" href="#about" data-ahnav-label="about">about</a><a class="ahnav-link" href="#philosophy" data-ahnav-label="philosophy">approach</a><a class="ahnav-link" href="#focus" data-ahnav-label="focus">focus</a><a class="ahnav-link" href="#skills" data-ahnav-label="skills">stack</a><a class="ahnav-link" href="#work" data-ahnav-label="work">work</a><a class="ahnav-link" href="#experiments" data-ahnav-label="experiments">lab</a><a class="ahnav-link" href="#journey" data-ahnav-label="journey">journey</a><a class="ahnav-link" href="#now" data-ahnav-label="now">now</a><a class="ahnav-link" href="#github" data-ahnav-label="github">github</a><a class="ahnav-link" href="#contact" data-ahnav-label="contact">contact</a>
+  </div><div class="ahnav-tools"><button id="th" type="button" aria-label="Toggle theme" aria-pressed="false">◐</button><button class="ahnav-language-button" type="button" aria-label="Switch to Arabic">ع</button></div>
+</nav>
+
+
+
+<svg class="trail" aria-hidden="true"><polyline id="tr"/></svg>
+<div id="bot" aria-hidden="true"><svg width="100%" height="100%" viewBox="0 0 240 300" overflow="visible" role="img" aria-label="Flying AI robot">
+<defs>
+<radialGradient id="rm" cx="35%" cy="28%" r="80%"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#A9BEEA"/></radialGradient>
+<linearGradient id="re" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2D8CFF" stop-opacity=".12"/><stop offset=".55" stop-color="#5FB0FF" stop-opacity=".55"/><stop offset="1" stop-color="#D6F6FF" stop-opacity=".95"/></linearGradient>
+<radialGradient id="ra" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#2D8CFF" stop-opacity=".45"/><stop offset="1" stop-color="#2D8CFF" stop-opacity="0"/></radialGradient>
+</defs>
+<g class="r-bob">
+<ellipse class="r-au" cx="120" cy="140" rx="86" ry="110" fill="url(#ra)"/>
+<g transform="translate(108 204)"><g class="r-arm" style="--b:55deg;--a:5deg;--d:1.6s;"><rect x="-9" y="-4" width="18" height="30" rx="9" fill="url(#rm)" stroke="#0A1030" stroke-width="2.5"/>
+<g transform="translate(0 26)"><g class="r-arm" style="--b:-80deg;--a:6deg;--d:1.6s;"><rect x="-8" y="0" width="16" height="26" rx="8" fill="url(#rm)" stroke="#0A1030" stroke-width="2.5"/><path d="M0,6V18" stroke="#2D8CFF" stroke-width="2.5" stroke-linecap="round"/><circle r="8" fill="#0A1030"/><rect x="-13" y="22" width="26" height="14" rx="7" fill="url(#rm)" stroke="#0A1030" stroke-width="2.5"/><rect x="-9" y="29" width="18" height="3" rx="1.5" fill="#2D8CFF"/><g class="fl"><g class="r-fire"><path d="M-7,38L0,68L7,38Z" fill="#2D8CFF"/><path d="M-3,38L0,56L3,38Z" fill="#E8FBFF"/></g></g></g></g></g></g>
+<g transform="translate(132 204)"><g class="r-arm" style="--b:-12deg;--a:5deg;--d:1.6s;animation-delay:-.8s;"><rect x="-9" y="-4" width="18" height="30" rx="9" fill="url(#rm)" stroke="#0A1030" stroke-width="2.5"/>
+<g transform="translate(0 26)"><g class="r-arm" style="--b:-8deg;--a:6deg;--d:1.6s;animation-delay:-.8s;"><rect x="-8" y="0" width="16" height="26" rx="8" fill="url(#rm)" stroke="#0A1030" stroke-width="2.5"/><path d="M0,6V18" stroke="#2D8CFF" stroke-width="2.5" stroke-linecap="round"/><circle r="8" fill="#0A1030"/><rect x="-13" y="22" width="26" height="14" rx="7" fill="url(#rm)" stroke="#0A1030" stroke-width="2.5"/><rect x="-9" y="29" width="18" height="3" rx="1.5" fill="#2D8CFF"/><g class="fl"><g class="r-fire"><path d="M-7,38L0,68L7,38Z" fill="#2D8CFF"/><path d="M-3,38L0,56L3,38Z" fill="#E8FBFF"/></g></g></g></g></g></g>
+<path d="M86,128Q120,118 154,128L146,178Q120,188 94,178Z" fill="url(#rm)" stroke="#0A1030" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="106,152 113,140 127,140 134,152 127,164 113,164" fill="#07102B" stroke="#2D8CFF" stroke-width="2.5"/>
+<text class="r-ai" x="120" y="157" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="12" fill="#7FE3FF">AI</text>
+<rect x="98" y="178" width="44" height="14" rx="6" fill="#0A1030"/><path d="M104,185H136" stroke="#2D8CFF" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M98,192H142L136,208H104Z" fill="url(#rm)" stroke="#0A1030" stroke-width="2.5" stroke-linejoin="round"/>
+<g transform="translate(80 140)"><g class="r-arm" style="--b:160deg;--a:6deg;--d:1.1s;"><rect x="-9" y="-4" width="18" height="34" rx="9" fill="url(#rm)" stroke="#0A1030" stroke-width="2.5"/>
+<g transform="translate(0 30)"><g class="r-arm" style="--b:-8deg;--a:8deg;--d:1.1s;"><rect x="-8" y="0" width="16" height="26" rx="8" fill="url(#rm)" stroke="#0A1030" stroke-width="2.5"/><path d="M0,6V20" stroke="#2D8CFF" stroke-width="2.5" stroke-linecap="round"/><circle cy="0" r="8" fill="#0A1030"/><rect x="-13" y="24" width="26" height="23" rx="9" fill="url(#rm)" stroke="#0A1030" stroke-width="2.5"/><path d="M-4,28V44M5,28V44" stroke="#0A1030" stroke-width="1.8" opacity=".35"/></g></g></g></g>
+<g transform="translate(160 140)"><g class="r-arm" style="--b:-35deg;--a:5deg;--d:1.6s;animation-delay:-.6s;"><rect x="-9" y="-4" width="18" height="34" rx="9" fill="url(#rm)" stroke="#0A1030" stroke-width="2.5"/>
+<g transform="translate(0 30)"><g class="r-arm" style="--b:-115deg;--a:7deg;--d:1.6s;animation-delay:-.6s;"><rect x="-8" y="0" width="16" height="26" rx="8" fill="url(#rm)" stroke="#0A1030" stroke-width="2.5"/><path d="M0,6V20" stroke="#2D8CFF" stroke-width="2.5" stroke-linecap="round"/><circle cy="0" r="8" fill="#0A1030"/><rect x="-13" y="24" width="26" height="23" rx="9" fill="url(#rm)" stroke="#0A1030" stroke-width="2.5"/><path d="M-4,28V44M5,28V44" stroke="#0A1030" stroke-width="1.8" opacity=".35"/></g></g></g></g>
+<ellipse cx="78" cy="136" rx="22" ry="17" fill="url(#rm)" stroke="#0A1030" stroke-width="2.5"/><path d="M62,140Q78,150 94,140" fill="none" stroke="#0A1030" stroke-width="3"/>
+<ellipse cx="162" cy="136" rx="22" ry="17" fill="url(#rm)" stroke="#0A1030" stroke-width="2.5"/><path d="M146,140Q162,150 178,140" fill="none" stroke="#0A1030" stroke-width="3"/>
+<rect x="108" y="112" width="24" height="14" rx="4" fill="#0A1030"/>
+
+<ellipse cx="120" cy="76" rx="46" ry="42" fill="url(#rm)" stroke="#0A1030" stroke-width="2.5"/>
+<path d="M90,44Q120,30 150,44" fill="none" stroke="#0A1030" stroke-width="2" opacity=".35"/>
+<ellipse cx="74" cy="80" rx="12" ry="17" fill="url(#rm)" stroke="#0A1030" stroke-width="2.5"/><ellipse cx="74" cy="80" rx="7" ry="11" fill="#05081A" stroke="#2D8CFF" stroke-width="3"/>
+<ellipse cx="166" cy="80" rx="12" ry="17" fill="url(#rm)" stroke="#0A1030" stroke-width="2.5"/><ellipse cx="166" cy="80" rx="7" ry="11" fill="#05081A" stroke="#2D8CFF" stroke-width="3"/>
+<ellipse cx="120" cy="80" rx="38" ry="29" fill="#05081A" stroke="#1E5BFF" stroke-width="2"/>
+<g class="r-bl"><g class="r-happy"><path d="M98,86Q106,70 114,86M126,86Q134,70 142,86" fill="none" stroke="#7FE3FF" stroke-width="5.5" stroke-linecap="round"/></g>
+<g class="r-cool"><path d="M96,72Q108,68 117,86Q104,88 96,72Z" fill="#7FE3FF"/><path d="M144,72Q132,68 123,86Q136,88 144,72Z" fill="#7FE3FF"/></g></g>
+</g></svg></div>
+
+<main>
+<section class="sec" id="home"><div class="wrap hero">
+<div class="hcol">
+  <span class="tag" data-i18n="&lt;/&gt; AI engineer · full-stack">&lt;/&gt; AI engineer · full-stack</span>
+  <h1 class="g">Ahmed Helmy</h1>
+  <p class="lead">I turn models into products people can actually use.</p>
+  <div class="card term"><div class="bar"><i></i><i></i><i></i><span>ahmed@helmy ~ zsh</span></div><pre id="ty"></pre></div>
+  <div class="btns"><a class="btn p" href="#work">View projects</a><a class="btn" href="#contact">git commit -m “hello”</a></div>
+</div>
+<figure class="pf">
+  <div id="pbot" aria-hidden="true"><svg width="100%" height="100%" viewBox="0 0 120 150" overflow="visible">
+<defs><linearGradient id="pg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#FFD9BD"/></linearGradient></defs>
+<g class="pb"><ellipse cx="60" cy="140" rx="30" ry="5" fill="#FF8A3D" opacity=".18"/>
+<g class="pfire"><path d="M44,132L48,150L52,132Z" fill="#FF8A3D"/><path d="M68,132L72,150L76,132Z" fill="#FF8A3D"/></g>
+<rect x="40" y="122" width="16" height="11" rx="4" fill="#1B2147"/><rect x="64" y="122" width="16" height="11" rx="4" fill="#1B2147"/>
+<line x1="60" y1="8" x2="60" y2="22" stroke="#1B2147" stroke-width="3" stroke-linecap="round"/><circle class="pbulb" cx="60" cy="7" r="6" fill="#FFB020" stroke="#1B2147" stroke-width="2.5"/>
+<rect x="14" y="38" width="9" height="22" rx="4" fill="#FF8A3D" stroke="#1B2147" stroke-width="2.5"/><rect x="97" y="38" width="9" height="22" rx="4" fill="#FF8A3D" stroke="#1B2147" stroke-width="2.5"/>
+<rect x="22" y="22" width="76" height="54" rx="15" fill="url(#pg1)" stroke="#1B2147" stroke-width="2.5"/>
+<rect x="30" y="30" width="60" height="38" rx="11" fill="#10163A"/>
+<g class="r-bl"><circle cx="46" cy="47" r="5.5" fill="#FFC857"/><circle cx="74" cy="47" r="5.5" fill="#FFC857"/></g>
+<path d="M51,57Q60,64 69,57" fill="none" stroke="#FFC857" stroke-width="3" stroke-linecap="round"/>
+<rect x="52" y="76" width="16" height="6" fill="#1B2147"/>
+<rect x="28" y="80" width="64" height="44" rx="15" fill="url(#pg1)" stroke="#1B2147" stroke-width="2.5"/>
+<rect x="43" y="91" width="34" height="16" rx="5" fill="#10163A"/><circle class="pled" cx="51" cy="99" r="3" fill="#FF8A3D"/><circle class="pled l2" cx="60" cy="99" r="3" fill="#FFC857"/><circle class="pled l3" cx="69" cy="99" r="3" fill="#4ADE80"/>
+<g transform="translate(26 90)"><rect x="-8" y="-4" width="14" height="30" rx="7" fill="url(#pg1)" stroke="#1B2147" stroke-width="2.5" transform="rotate(12)"/></g>
+<g class="pen" transform="translate(93 90)"><rect x="-6" y="-4" width="14" height="28" rx="7" fill="url(#pg1)" stroke="#1B2147" stroke-width="2.5" transform="rotate(-18)"/><circle cx="-3" cy="26" r="7" fill="#1B2147"/><path d="M-6,30L-20,46L-14,48L-2,34Z" fill="#FFC857" stroke="#1B2147" stroke-width="2" stroke-linejoin="round"/><path d="M-20,46L-23,53L-14,48Z" fill="#FF8A3D" stroke="#1B2147" stroke-width="1.5" stroke-linejoin="round"/></g>
+</g></svg></div>
+  <div class="ph" id="ph" title="Click to change photo"><img id="me" src="ahmed.jpg" alt="Ahmed Helmy portrait"><div class="wr" aria-live="off"><span id="wt"></span><i class="cur"></i></div></div>
+  <figcaption class="card"><span class="dot"></span>Ahmed Helmy · AI Engineer</figcaption>
+  <input id="pin" type="file" accept="image/*" hidden>
+</figure>
+</div></section>
+
+<section class="sec" id="about"><div class="wrap">
+  <span class="tag">&lt;About /&gt;</span><h2 class="g">Who’s behind the code.</h2>
+  <div class="about-layout"><div class="about-copy"><p class="editorial-lead">I’m Ahmed Helmy, an AI engineer and full-stack developer interested in turning capable models into useful, well-crafted software.</p><p>I think across the whole product: understand the problem, choose practical tools, design the system, and make the experience clear for the people using it. My work sits where language models, computer vision, generative AI, and full-stack engineering meet.</p><p>Curiosity drives the exploration; thoughtful engineering makes the result useful, maintainable, and ready to grow.</p></div>
+  <div class="card json"><div class="bar"><i></i><i></i><i></i><span>engineer_profile.json</span></div><pre><span class="punct">{</span>
+  <span class="k">"name"</span>: <span class="s">"Ahmed Helmy"</span>,
+  <span class="k">"role"</span>: <span class="s">"AI Engineer &amp; Full-Stack Developer"</span>,
+  <span class="k">"focus"</span>: [<span class="s">"LLM Applications"</span>, <span class="s">"Computer Vision"</span>, <span class="s">"Generative AI"</span>, <span class="s">"Full-Stack Engineering"</span>],
+  <span class="k">"cloud"</span>: <span class="s">"Google Cloud Platform"</span>,
+  <span class="k">"ai_ecosystem"</span>: <span class="s">"Hugging Face"</span>
+<span class="punct">}</span></pre></div></div>
+</section>
+
+<section class="sec" id="philosophy"><div class="wrap philosophy-wrap">
+  <span class="tag">&lt;Philosophy /&gt;</span><div class="philosophy-grid"><div><span class="section-index">01 / PRINCIPLES</span><h2 class="g">Engineering beyond the code.</h2></div><div class="philosophy-copy"><p>I believe great software is not just about writing code — it’s about solving real problems through thoughtful engineering.</p><p>My approach combines artificial intelligence, modern software architecture, and intuitive user experiences to transform complex ideas into practical digital products.</p><p>I focus on building systems that are intelligent, scalable, maintainable, and designed around real-world needs.</p><strong>Think deeply. Engineer carefully. Build intelligently.</strong></div></div>
+</div></section>
+
+<section class="sec ft" id="focus">
+  <div class="ft-stage">
+    <canvas class="ft-warp" aria-hidden="true"></canvas>
+    <div class="ft-vig" aria-hidden="true"></div>
+    <header class="ft-intro">
+      <span class="tag">&lt;AI_Focus /&gt;</span>
+      <h2 class="ft-h" aria-label="Where intelligence meets engineering.">Where intelligence meets engineering.</h2>
+      <p class="ft-cue">Keep scrolling to fly through</p>
+    </header>
+    <div class="ft-world">
+    <article class="card ft-card" data-side="left"><div class="focus-top"><span class="focus-mark">[LLM]</span><span class="focus-num">01</span></div><h3>Large Language Models</h3><p>Building AI-powered applications, conversational systems, contextual memory, and intelligent workflows.</p><div class="techline">Python <i>·</i> LangChain <i>·</i> Hugging Face <i>·</i> LLM APIs</div></article>
+    <article class="card ft-card" data-side="right"><div class="focus-top"><span class="focus-mark">[CV]</span><span class="focus-num">02</span></div><h3>Computer Vision</h3><p>Developing intelligent visual systems for image processing, face detection, and real-time visual analysis.</p><div class="techline">Python <i>·</i> OpenCV <i>·</i> Computer Vision</div></article>
+    <article class="card ft-card" data-side="left"><div class="focus-top"><span class="focus-mark">[GEN]</span><span class="focus-num">03</span></div><h3>Generative AI</h3><p>Exploring AI-powered content generation and intelligent creative tools.</p><div class="techline">Generative AI <i>·</i> AI APIs <i>·</i> Python</div></article>
+    <article class="card ft-card" data-side="right"><div class="focus-top"><span class="focus-mark">[SYS]</span><span class="focus-num">04</span></div><h3>AI Engineering</h3><p>Integrating intelligent models into full-stack applications and building complete software experiences.</p><div class="techline">Python <i>·</i> Node.js <i>·</i> React <i>·</i> Cloud</div></article>
+    </div>
+    <div class="ft-depth" aria-hidden="true"><i></i></div>
+  </div>
+</section>
+
+<section class="sec ly" id="skills"><div class="ly-stage"><div class="ly-grid">
+  <div class="ly-scene" aria-hidden="true"><div class="ly-stack"><div class="ly-slab"><span>01 / languages</span><em>5</em></div><div class="ly-slab"><span>02 / frontend</span><em>3</em></div><div class="ly-slab"><span>03 / backend</span><em>4</em></div><div class="ly-slab"><span>04 / mobile</span><em>2</em></div><div class="ly-slab"><span>05 / ai &amp; machine learning</span><em>5</em></div><div class="ly-slab"><span>06 / tools &amp; infrastructure</span><em>5</em></div></div></div>
+  <div class="ly-info">
+    <span class="tag">&lt;Skills /&gt;</span>
+    <h2 class="g">Stack, loaded.</h2>
+    <div class="ly-panes">
+      <div class="ly-pane ly-overview on"><p class="ly-k">overview</p><h3>6 layers · 24 tools</h3><p class="ly-hint">Scroll to pull the stack apart, layer by layer.</p></div>
+      <div class="ly-pane"><p class="ly-k">01 / 06</p><h3>languages</h3><ul class="ly-chips"><li>Python</li><li>JavaScript</li><li>Java</li><li>HTML</li><li>CSS</li></ul></div><div class="ly-pane"><p class="ly-k">02 / 06</p><h3>frontend</h3><ul class="ly-chips"><li>React.js</li><li>Next.js</li><li>Vue.js</li></ul></div><div class="ly-pane"><p class="ly-k">03 / 06</p><h3>backend</h3><ul class="ly-chips"><li>Node.js</li><li>Express.js</li><li>Hono.js</li><li>Bun.js</li></ul></div><div class="ly-pane"><p class="ly-k">04 / 06</p><h3>mobile</h3><ul class="ly-chips"><li>React Native</li><li>Expo</li></ul></div><div class="ly-pane"><p class="ly-k">05 / 06</p><h3>ai &amp; machine learning</h3><ul class="ly-chips"><li>LangChain</li><li>Hugging Face Transformers</li><li>OpenCV</li><li>Tesseract.js</li><li>AI APIs</li></ul></div><div class="ly-pane"><p class="ly-k">06 / 06</p><h3>tools &amp; infrastructure</h3><ul class="ly-chips"><li>Git</li><li>GitHub</li><li>Google Cloud Platform</li><li>Appwrite</li><li>Supabase</li></ul></div>
+    </div>
+    <div class="ly-prog" aria-hidden="true"><i></i></div>
+  </div>
+</div></div></section>
+
+<section class="sec" id="work"><div class="wrap">
+  <span class="tag">&lt;Projects /&gt;</span><h2 class="g">Things I’ve shipped.</h2><p class="section-intro">A selection of product ideas across AI, software, and everyday workflows. Select a project for its brief.</p>
+</div>
+  <div class="work-pin" id="work-pin"><div class="work-sticky">
+    <div class="pg" id="pg"></div>
+    <div class="work-hud" aria-hidden="true"><span id="work-cnt">01</span> / 05<div class="work-bar"><b id="work-fill"></b></div></div>
+  </div></div>
+</section>
+
+<section class="sec" id="experiments"><div class="wrap">
+  <span class="tag">&lt;Experiments /&gt;</span><h2 class="g">Exploring ideas. Building possibilities.</h2>
+</div>
+<div class="exp-pin" id="exp-pin"><div class="exp-stage">
+  <div class="experiment-columns" id="exp-wheel"><div class="experiment-group"><div class="group-heading"><span class="section-index">01</span><h3>AI &amp; Intelligent Systems</h3></div><div class="experiment-list">
+    <article class="experiment-row"><span>01</span><div><h4>DocuQuery</h4><p>Semantic search and question answering through uploaded documents.</p></div><b>AI / NLP</b></article>
+    <article class="experiment-row"><span>02</span><div><h4>PocketAI Assistant</h4><p>A voice-enabled mobile assistant for natural conversation.</p></div><b>Mobile / AI</b></article>
+    <article class="experiment-row"><span>03</span><div><h4>Customer Sentiment Analyzer</h4><p>Classifies customer feedback with machine-learning models.</p></div><b>ML / NLP</b></article>
+    <article class="experiment-row"><span>04</span><div><h4>Smart Face &amp; Eye Detection</h4><p>A real-time face and eye detection computer-vision experiment.</p></div><b>Vision</b></article>
+  </div></div><div class="experiment-group"><div class="group-heading"><span class="section-index">02</span><h3>Full-Stack &amp; Mobile</h3></div><div class="experiment-list">
+    <article class="experiment-row"><span>05</span><div><h4>QuickOrder</h4><p>Mobile restaurant ordering with cart management.</p></div><b>Mobile</b></article>
+    <article class="experiment-row"><span>06</span><div><h4>HabitPulse</h4><p>Offline-first habit tracking with local data synchronization.</p></div><b>Mobile / Data</b></article>
+    <article class="experiment-row"><span>07</span><div><h4>Restaurant POS</h4><p>Restaurant operations for billing, kitchen orders, and sales insights.</p></div><b>Full-Stack</b></article>
+    <article class="experiment-row"><span>08</span><div><h4>Real-Time Kanban</h4><p>A collaborative task board with interactive drag-and-drop workflows.</p></div><b>Web / Realtime</b></article>
+  </div></div></div>
+  <div class="exp-hud" aria-hidden="true"><b id="exp-cn">01</b> / 08 · <span id="exp-cg"></span><div class="exp-bar"><i id="exp-fl"></i></div></div>
+</div></div></section>
+
+<section class="sec" id="journey">
+  <div class="jrn-pin">
+    <div class="jrn-bg" aria-hidden="true"><i class="jrn-orb o1"></i><i class="jrn-orb o2"></i><div class="jrn-grid"></div></div>
+    <div class="jrn-top"><span class="tag">&lt;Journey.log /&gt;</span></div>
+    <div class="jrn-rail" data-rail>
+      <div class="jrn-panel jrn-intro" data-i="0">
+        <div class="jrn-vis" aria-hidden="true" data-vis="rings"></div>
+        <div class="jrn-introcopy">
+          <h2 class="jrn-title"><span class="jrn-mask"><span class="g">A journey built with curiosity.</span></span></h2>
+          <div class="jrn-hint"><b aria-hidden="true"></b><span>scroll to travel through time</span></div>
+        </div>
+      </div>
+      <article class="jrn-panel" data-i="1">
+        <div class="jrn-num" aria-hidden="true">01</div>
+        <div class="jrn-vis" aria-hidden="true" data-vis="rings"></div>
+        <div class="jrn-copy"><code class="jrn-meta">commit 01 · curiosity</code><h3 class="jrn-h"><span class="jrn-mask"><span>The Beginning</span></span></h3><p class="jrn-d">Started exploring programming at an early age, driven by curiosity and a passion for understanding how technology works.</p></div>
+      </article>
+      <article class="jrn-panel" data-i="2">
+        <div class="jrn-num" aria-hidden="true">02</div>
+        <div class="jrn-vis" aria-hidden="true" data-vis="grid"></div>
+        <div class="jrn-copy"><code class="jrn-meta">commit 02 · expand</code><h3 class="jrn-h"><span class="jrn-mask"><span>Exploring Development</span></span></h3><p class="jrn-d">Expanded into frontend engineering, backend development, and modern web technologies.</p></div>
+      </article>
+      <article class="jrn-panel" data-i="3">
+        <div class="jrn-num" aria-hidden="true">03</div>
+        <div class="jrn-vis" aria-hidden="true" data-vis="neural"></div>
+        <div class="jrn-copy"><code class="jrn-meta">commit 03 · intelligence</code><h3 class="jrn-h"><span class="jrn-mask"><span>Entering AI</span></span></h3><p class="jrn-d">Started exploring artificial intelligence, computer vision, language models, and intelligent automation.</p></div>
+      </article>
+      <article class="jrn-panel" data-i="4">
+        <div class="jrn-num" aria-hidden="true">04</div>
+        <div class="jrn-vis" aria-hidden="true" data-vis="layers"></div>
+        <div class="jrn-copy"><code class="jrn-meta">commit 04 · build</code><h3 class="jrn-h"><span class="jrn-mask"><span>Building Products</span></span></h3><p class="jrn-d">Moved beyond experiments into building complete applications that combine AI capabilities with real-world software engineering.</p></div>
+      </article>
+      <article class="jrn-panel" data-i="5">
+        <div class="jrn-num" aria-hidden="true">∞</div>
+        <div class="jrn-vis" aria-hidden="true" data-vis="orbit"></div>
+        <div class="jrn-copy"><code class="jrn-meta">HEAD · next</code><h3 class="jrn-h"><span class="jrn-mask"><span>What’s Next?</span></span></h3><p class="jrn-d">Continuously learning, experimenting, and building intelligent digital experiences.</p></div>
+      </article>
+    </div>
+    <div class="jrn-hud">
+      <div class="jrn-cnt" aria-hidden="true"><span class="win"><span class="roll" data-roll><span>00</span><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span></span></span><em>/ 05</em></div>
+      <nav class="jrn-steps" aria-label="Journey chapters"><i class="jrn-bar" data-bar></i><button class="jrn-step" type="button" aria-label="Go to intro"><span>intro</span></button><button class="jrn-step" type="button" aria-label="Go to curiosity"><span>curiosity</span></button><button class="jrn-step" type="button" aria-label="Go to expand"><span>expand</span></button><button class="jrn-step" type="button" aria-label="Go to intelligence"><span>intelligence</span></button><button class="jrn-step" type="button" aria-label="Go to build"><span>build</span></button><button class="jrn-step" type="button" aria-label="Go to next"><span>next</span></button></nav>
+    </div>
+  </div>
+</section>
+
+<section class="sec kt" id="now"><div class="kt-stage">
+  <header class="kt-top"><span class="tag">&lt;Now_Building /&gt;</span><h2 class="g">Always learning. Always building.</h2></header>
+  <div class="kt-body"><div class="kt-rail" aria-hidden="true"><i></i></div><ol class="kt-list"><li class="kt-row"><span class="kt-i">01</span><span class="kt-t">Advanced LLM Orchestration</span><span class="kt-s"><i class="pulse-dot"></i>IN PROGRESS</span></li><li class="kt-row"><span class="kt-i">02</span><span class="kt-t">Microservices Architecture</span><span class="kt-s"><i class="pulse-dot"></i>IN PROGRESS</span></li><li class="kt-row"><span class="kt-i">03</span><span class="kt-t">Production-Ready AI Pipelines</span><span class="kt-s"><i class="pulse-dot"></i>IN PROGRESS</span></li><li class="kt-row"><span class="kt-i">04</span><span class="kt-t">Google Cloud Platform Optimization</span><span class="kt-s"><i class="pulse-dot"></i>IN PROGRESS</span></li><li class="kt-row"><span class="kt-i">05</span><span class="kt-t">AI Model Fine-Tuning</span><span class="kt-s"><i class="pulse-dot"></i>IN PROGRESS</span></li><li class="kt-row"><span class="kt-i">06</span><span class="kt-t">Scalable Backend Systems</span><span class="kt-s"><i class="pulse-dot"></i>IN PROGRESS</span></li></ol></div>
+  <p class="kt-hud" aria-hidden="true"><b>01</b> / 06</p>
+</div></section>
+
+<section class="sec gx" id="github"><div class="gx-stage">
+  <span class="tag gx-tag">&lt;GitHub /&gt;</span>
+  <h2 class="gx-title" id="gx-title" aria-label="Code speaks louder.">Code speaks louder.</h2>
+  <div class="gx-track" id="gx-track"></div>
+  <div class="gx-prog" aria-hidden="true"><i id="gx-bar"></i></div>
+  <p class="gx-hud" aria-hidden="true"><b id="gx-n">00</b> / <span id="gx-tot">00</span></p>
+</div></section>
+
+<section class="sec ct-contact" id="contact">
+  <div class="ct-cinematic" id="ct-cinematic">
+    <header class="ct-hero">
+      <div class="ct-hero-inner"><span class="ct-tag">&lt;Contact /&gt;</span><h2 class="ct-hero-title">Let’s build something.</h2><p class="ct-hero-copy">Have an interesting idea, a challenging problem, or an opportunity to collaborate? Scroll and pick how you want to reach me.</p><i class="ct-arrow" aria-hidden="true"></i></div>
+    </header>
+    <div class="ct-scroll-wrap" id="ct-scroll-wrap">
+      <div class="ct-stage" id="ct-stage">
+        <div class="ct-grid-bg" aria-hidden="true"></div>
+        <div class="ct-inner"><div class="ct-panes" id="ct-panes" aria-live="polite"></div><div class="ct-deck"><div class="ct-stack" id="ct-stack"></div></div></div>
+        <div class="ct-dots" id="ct-dots" aria-label="Contact methods"></div><div class="ct-hint" id="ct-hint" aria-live="polite">Scroll</div>
+      </div>
+    </div>
+  </div>
+  <div class="ct-timeline" id="ct-timeline">
+    <span class="ct-tag">&lt;All contacts /&gt;</span><div class="ct-timeline-title-row"><h2 class="ct-timeline-title">Pick any way to reach me.</h2><button class="ct-back" id="ct-back" type="button">↑ Back to the animation</button></div><p class="ct-timeline-copy">Every channel in one place. Tap Contact now to open the app directly.</p><div class="ct-contact-grid" id="ct-contact-grid"></div>
+  </div>
+</section>
+</main>
+<footer data-i18n="© 2026 Ahmed Helmy · designed with intention, built with code">© 2026 Ahmed Helmy · designed with intention, built with code</footer>
+
+<script src="i18n.js"></script>
+<script type="module" src="app.js"></script>
+<script src="navbar.js"></script>
+<script type="module" src="portfolio.js"></script>
+<script src="philosophy-curtain.js" defer></script>
+<script src="home-scroll.js" defer></script>
+<script src="about-scroll.js" defer></script>
+<script src="journey-scroll.js" defer></script>
+<script src="now-kinetic.js" defer></script>
+<script src="github-tunnel.js" defer></script>
+<script src="focus-tunnel.js" defer></script>
+<script src="stack-layers.js" defer></script>
+<script type="module" src="contact.js"></script>
+</body>
+</html>
