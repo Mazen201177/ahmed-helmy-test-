@@ -43,7 +43,7 @@ html[lang="ar"] .cmd bdi{direction:ltr;unicode-bidi:isolate}
 html[lang="ar"] .dialog-content,html[lang="ar"] .dialog-fields,html[lang="ar"] .dialog-field,html[lang="ar"] .dialog-foot{direction:rtl;text-align:right}
 html[lang="ar"] .dialog-tech{direction:ltr;unicode-bidi:isolate;text-align:left}
 html[lang="ar"] #bar{transform-origin:100% 50%}
-@media(max-width:600px){html[lang="ar"] .ahnav{direction:rtl}html[lang="ar"] .ahnav-links{direction:rtl}}
+@media(max-width:600px){html[lang="ar"] .ahnav-links{direction:rtl}}
 
 /* ===== Projects: horizontal scroll gallery (design B) ===== */
 #work{display:block;padding-bottom:0}

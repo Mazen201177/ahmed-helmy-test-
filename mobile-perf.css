@@ -1,0 +1,37 @@
+/* Phone / touch performance pass. Visual look stays the same, but the things
+   that are expensive to repaint every scroll frame are removed or simplified.
+   Desktop is untouched. */
+@media (max-width: 820px), (pointer: coarse) {
+  /* backdrop-filter re-blurs everything behind the element on every frame */
+  .card,
+  .ahnav,
+  .ly-pane,
+  .gx-panel,
+  #exp-wheel .experiment-row,
+  .project-dialog::backdrop { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+  html[data-theme="dark"] .card { background: rgba(12, 22, 58, .82); }
+  html[data-theme="light"] .card { background: rgba(255, 255, 255, .92); }
+
+  /* huge blurred blobs -> cheap radial gradients (same glow, no blur pass) */
+  .jrn-orb { filter: none !important; background: radial-gradient(closest-side, rgb(var(--rgb)) 0%, transparent 100%) !important; opacity: .28; }
+  .pf::before { filter: none; animation: none; opacity: .22; background: radial-gradient(closest-side, var(--c1), transparent); inset: -26px -26px 10px; }
+
+  /* per-frame blur() on scroll-driven text is the most expensive thing here */
+  .jrn-intro > *, .jrn-introcopy, .ft-w { filter: none !important; }
+  .ct-fx { filter: none; transition: opacity .5s, transform .6s cubic-bezier(.2, .8, .2, 1); }
+
+  /* the page-wide star layers: freeze the drift animation, keep the look */
+  .stars, .stars.b { animation: none !important; }
+
+  /* keep layers lean: promote only what really moves every frame */
+  .jrn-orb { will-change: auto; }
+
+  /* smoother touch scrolling */
+  html { scroll-behavior: auto; }
+  body { -webkit-overflow-scrolling: touch; }
+
+  /* journey: animate the progress bar with transform (no layout) and drop the
+     per-frame SVG glow filter */
+  .jrn-bar { width: calc(100% - 100% / var(--n)); transform: scaleX(var(--p, 0)); transform-origin: 0 50%; }
+  .jrn-vis svg { filter: none; }
+}

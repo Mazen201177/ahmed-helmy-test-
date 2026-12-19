@@ -49,7 +49,7 @@
   if (window.siteI18n && window.siteI18n.subscribe) window.siteI18n.subscribe(splitHeading);
 
   /* ---------- warp stars ---------- */
-  var COUNT = 420, DEPTH = 1400, stars = [], colors = { a: "#7FB8FF", b: "#22D3B7", c: "#B79CFF" };
+  var SMALL = matchMedia("(max-width: 820px), (pointer: coarse)").matches, COUNT = SMALL ? 130 : 420, DEPTH = 1400, stars = [], colors = { a: "#7FB8FF", b: "#22D3B7", c: "#B79CFF" };
   function seed(s) { s.x = (Math.random() - .5) * 2400; s.y = (Math.random() - .5) * 1600; s.z = Math.random() * DEPTH + 1; s.h = Math.random(); return s; }
   function readColors() {
     var cs = getComputedStyle(document.documentElement);
@@ -62,7 +62,7 @@
 
   function resize() {
     vw = innerWidth; vh = innerHeight;
-    var dpr = Math.min(devicePixelRatio || 1, 2);
+    var dpr = Math.min(devicePixelRatio || 1, SMALL ? 1.25 : 2);
     canvas.width = vw * dpr; canvas.height = vh * dpr;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     if (!stars.length) for (var i = 0; i < COUNT; i++) stars.push(seed({}));

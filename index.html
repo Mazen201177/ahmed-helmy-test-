@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ahmed Helmy</title>
+<script>try{var R=document.documentElement;R.dataset.theme=localStorage.getItem("th")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");if(!sessionStorage.getItem("intro-seen")&&!matchMedia("(prefers-reduced-motion: reduce)").matches)R.classList.add("intro-on")}catch(e){}</script>
+<link rel="stylesheet" href="intro.css">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,700;1,800&family=JetBrains+Mono:wght@400;600&display=swap">
 
@@ -19,16 +21,83 @@
 <link rel="stylesheet" href="now-kinetic.css">
 <link rel="stylesheet" href="github-tunnel.css">
 <link rel="stylesheet" href="contact.css">
+<link rel="stylesheet" href="mobile-perf.css">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
+<div id="intro" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 580" preserveAspectRatio="xMidYMid meet" width="100%" height="100%" focusable="false">
+  <defs>
+    <radialGradient id="in-n1" cx="50%" cy="50%" r="50%"><stop offset="0" class="in-s1" stop-opacity=".95"/><stop offset="1" class="in-s1" stop-opacity="0"/></radialGradient>
+    <radialGradient id="in-n2" cx="50%" cy="50%" r="50%"><stop offset="0" class="in-s2" stop-opacity=".95"/><stop offset="1" class="in-s2" stop-opacity="0"/></radialGradient>
+    <radialGradient id="in-hl" cx="50%" cy="50%" r="50%"><stop offset="0" class="in-s1" stop-opacity=".38"/><stop offset=".6" class="in-s2" stop-opacity=".12"/><stop offset="1" class="in-s2" stop-opacity="0"/></radialGradient>
+    <linearGradient id="in-gm" gradientUnits="userSpaceOnUse" x1="-76" y1="-30" x2="44" y2="30"><stop offset="0" class="in-a"/><stop offset="1" class="in-b"/></linearGradient>
+    <linearGradient id="in-gt" gradientUnits="userSpaceOnUse" x1="140" y1="0" x2="460" y2="0"><stop offset="0" class="in-t1"/><stop offset="1" class="in-t2"/></linearGradient>
+    <linearGradient id="in-gr" gradientUnits="userSpaceOnUse" x1="200" y1="0" x2="400" y2="0"><stop offset="0" class="in-r1"/><stop offset="1" class="in-r2"/></linearGradient>
+    <linearGradient id="in-sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" class="in-sh0"/><stop offset=".5" class="in-sh1"/><stop offset="1" class="in-sh0"/></linearGradient>
+    <pattern id="in-grid" width="40" height="40" patternUnits="userSpaceOnUse"><path class="in-gridline" d="M40 0H0V40"/></pattern>
+    <radialGradient id="in-fd" cx="300" cy="250" r="400" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <mask id="in-gmask" maskUnits="userSpaceOnUse" x="-3000" y="-3000" width="6600" height="6580"><rect x="-3000" y="-3000" width="6600" height="6580" fill="url(#in-fd)"/></mask>
+    <clipPath id="in-cn"><rect class="in-wipe" x="100" y="400" width="400" height="76"/></clipPath>
+    <clipPath id="in-ct"><text class="in-name" x="300" y="450">Ahmed Helmy</text></clipPath>
+  </defs>
+  <rect class="in-bg" x="-3000" y="-3000" width="6600" height="6580"/>
+  <g class="in-gl"><circle class="in-gl1" cx="120" cy="110" r="380" opacity="var(--glow)"/><circle class="in-gl2" cx="520" cy="470" r="380" opacity="var(--glow)"/></g>
+  <g class="in-gl" mask="url(#in-gmask)"><rect x="-3000" y="-3000" width="6600" height="6580" fill="url(#in-grid)"/></g>
+  <g transform="translate(300 235)">
+    <circle class="in-halo in-box" r="190"/>
+    <circle class="in-ring" r="150" pathLength="1" style="stroke-dasharray:1" transform="rotate(-90)"/>
+    <g class="in-spin">
+      <circle class="in-dot in-c1" cx="0.0" cy="-150.0" r="2.6" style="--sx:437px;--sy:5px;--dl:0.000s"/>
+      <circle class="in-dot in-c2" cx="38.8" cy="-144.9" r="1.9" style="--sx:420px;--sy:118px;--dl:0.022s"/>
+      <circle class="in-dot in-g" cx="75.0" cy="-129.9" r="2.6" style="--sx:376px;--sy:223px;--dl:0.044s"/>
+      <circle class="in-dot in-c1" cx="106.1" cy="-106.1" r="1.9" style="--sx:305px;--sy:312px;--dl:0.066s"/>
+      <circle class="in-dot in-c2" cx="129.9" cy="-75.0" r="2.6" style="--sx:214px;--sy:381px;--dl:0.088s"/>
+      <circle class="in-dot in-g" cx="144.9" cy="-38.8" r="1.9" style="--sx:108px;--sy:423px;--dl:0.110s"/>
+      <circle class="in-dot in-c1" cx="150.0" cy="0.0" r="2.6" style="--sx:-5px;--sy:437px;--dl:0.132s"/>
+      <circle class="in-dot in-c2" cx="144.9" cy="38.8" r="1.9" style="--sx:-118px;--sy:420px;--dl:0.154s"/>
+      <circle class="in-dot in-g" cx="129.9" cy="75.0" r="2.6" style="--sx:-223px;--sy:376px;--dl:0.176s"/>
+      <circle class="in-dot in-c1" cx="106.1" cy="106.1" r="1.9" style="--sx:-312px;--sy:305px;--dl:0.198s"/>
+      <circle class="in-dot in-c2" cx="75.0" cy="129.9" r="2.6" style="--sx:-381px;--sy:214px;--dl:0.220s"/>
+      <circle class="in-dot in-g" cx="38.8" cy="144.9" r="1.9" style="--sx:-423px;--sy:108px;--dl:0.242s"/>
+      <circle class="in-dot in-c1" cx="0.0" cy="150.0" r="2.6" style="--sx:-437px;--sy:-5px;--dl:0.264s"/>
+      <circle class="in-dot in-c2" cx="-38.8" cy="144.9" r="1.9" style="--sx:-420px;--sy:-118px;--dl:0.286s"/>
+      <circle class="in-dot in-g" cx="-75.0" cy="129.9" r="2.6" style="--sx:-376px;--sy:-223px;--dl:0.308s"/>
+      <circle class="in-dot in-c1" cx="-106.1" cy="106.1" r="1.9" style="--sx:-305px;--sy:-312px;--dl:0.330s"/>
+      <circle class="in-dot in-c2" cx="-129.9" cy="75.0" r="2.6" style="--sx:-214px;--sy:-381px;--dl:0.352s"/>
+      <circle class="in-dot in-g" cx="-144.9" cy="38.8" r="1.9" style="--sx:-108px;--sy:-423px;--dl:0.374s"/>
+      <circle class="in-dot in-c1" cx="-150.0" cy="0.0" r="2.6" style="--sx:5px;--sy:-437px;--dl:0.396s"/>
+      <circle class="in-dot in-c2" cx="-144.9" cy="-38.8" r="1.9" style="--sx:118px;--sy:-420px;--dl:0.418s"/>
+      <circle class="in-dot in-g" cx="-129.9" cy="-75.0" r="2.6" style="--sx:223px;--sy:-376px;--dl:0.440s"/>
+      <circle class="in-dot in-c1" cx="-106.1" cy="-106.1" r="1.9" style="--sx:312px;--sy:-305px;--dl:0.462s"/>
+      <circle class="in-dot in-c2" cx="-75.0" cy="-129.9" r="2.6" style="--sx:381px;--sy:-214px;--dl:0.484s"/>
+      <circle class="in-dot in-g" cx="-38.8" cy="-144.9" r="1.9" style="--sx:423px;--sy:-108px;--dl:0.506s"/>
+    </g>
+    <circle class="in-wave in-box" r="150"/>
+    <g class="in-mark in-box">
+      <path class="in-mk in-teal in-draw in-d1" pathLength="1" d="M-98-24L-126 0L-98 24"/>
+      <path class="in-mk in-grad in-draw in-d2" pathLength="1" d="M-76 30L-56-30L-36 30"/>
+      <path class="in-mk in-grad in-draw in-d3" pathLength="1" d="M-69 10H-43"/>
+      <path class="in-mk in-grad in-draw in-d3" pathLength="1" d="M-20-30V30M20-30V30M-20 0H20"/>
+      <path class="in-mk in-teal in-draw in-d4" pathLength="1" d="M40 30L72-30"/>
+      <path class="in-mk in-teal in-draw in-d5" pathLength="1" d="M98-24L126 0L98 24"/>
+    </g>
+  </g>
+  <g clip-path="url(#in-cn)"><text class="in-name fill" x="300" y="450">Ahmed Helmy</text></g>
+  <g clip-path="url(#in-ct)"><g transform="skewX(-18)"><rect class="in-shine" x="330" y="400" width="120" height="76"/></g></g>
+  <line class="in-rule" x1="240" y1="474" x2="360" y2="474"/>
+  <text class="in-tag" x="300" y="510">AI ENGINEER · FULL-STACK</text>
+  <g class="in-trk"><rect class="in-track" x="200" y="546" width="200" height="3" rx="1.5"/></g>
+  <rect class="in-bar" x="200" y="546" width="200" height="3" rx="1.5"/>
+</svg></div>
+<script src="intro.js"></script>
 <div class="bg"></div><div class="stars"></div><div class="stars b"></div><div id="bar"></div>
 <!-- OLD NAVBAR
 <nav aria-label="Sections"><b>&lt;AH/&gt;</b><a href="#home" class="on">home</a><a href="#about">about</a><a href="#skills">skills</a><a href="#work">work</a><a href="#contact">contact</a><button id="th" type="button" aria-label="Toggle theme">◐</button></nav>
 -->
 <nav class="ahnav" aria-label="Main" dir="ltr">
+  <button class="ahnav-menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="ahnav-links"><span></span><span></span><span></span></button>
   <a class="ahnav-logo" href="#home" aria-label="Ahmed Helmy home">&lt;AH/&gt;</a>
-  <div class="ahnav-links"><span class="ahnav-indicator" aria-hidden="true"></span>
+  <div class="ahnav-links" id="ahnav-links"><span class="ahnav-indicator" aria-hidden="true"></span>
     <a class="ahnav-link on" href="#home" data-ahnav-label="home" aria-current="page">home</a><a class="ahnav-link" href="#about" data-ahnav-label="about">about</a><a class="ahnav-link" href="#philosophy" data-ahnav-label="philosophy">approach</a><a class="ahnav-link" href="#focus" data-ahnav-label="focus">focus</a><a class="ahnav-link" href="#skills" data-ahnav-label="skills">stack</a><a class="ahnav-link" href="#work" data-ahnav-label="work">work</a><a class="ahnav-link" href="#experiments" data-ahnav-label="experiments">lab</a><a class="ahnav-link" href="#journey" data-ahnav-label="journey">journey</a><a class="ahnav-link" href="#now" data-ahnav-label="now">now</a><a class="ahnav-link" href="#github" data-ahnav-label="github">github</a><a class="ahnav-link" href="#contact" data-ahnav-label="contact">contact</a>
   </div><div class="ahnav-tools"><button id="th" type="button" aria-label="Toggle theme" aria-pressed="false">◐</button><button class="ahnav-language-button" type="button" aria-label="Switch to Arabic">ع</button></div>
 </nav>

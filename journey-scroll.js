@@ -59,7 +59,7 @@
   new MutationObserver(readColors).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
 
   /* ---------- scroll model ---------- */
-  var top = 0, span = 1, vw = innerWidth, smooth = 0, ticking = false, last = 0;
+  var lastRgb = "", top = 0, span = 1, vw = innerWidth, smooth = 0, ticking = false, last = 0;
   function measure() {
     vw = rail.parentElement.clientWidth;
     top = root.getBoundingClientRect().top + scrollY;
@@ -76,13 +76,16 @@
     var f = smooth * (N - 1);
     rail.style.transform = "translate3d(" + (-f * vw) + "px,0,0)";
     panels.forEach(function (p, i) {
-      var t = i - f;
+      var t = i - f, far = Math.abs(t) > 1.25;
+      if (far && p._far) return;           // off-screen panel already parked: skip style work
+      p._far = far;
       p.style.setProperty("--t", t.toFixed(4));
       p.style.setProperty("--a", Math.min(1, Math.abs(t)).toFixed(4));
     });
     if (colors.length) {
-      var i0 = Math.floor(clamp(f, 0, N - 1)), i1 = Math.min(N - 1, i0 + 1), k = f - i0;
-      root.style.setProperty("--rgb", colors[i0].map(function (v, j) { return Math.round(lerp(v, colors[i1][j], k)); }).join(","));
+      var i0 = Math.floor(clamp(f, 0, N - 1)), i1 = Math.min(N - 1, i0 + 1), k = Math.round((f - i0) * 24) / 24;   // 24 colour steps: far fewer subtree restyles
+      var rgb = colors[i0].map(function (v, j) { return Math.round(lerp(v, colors[i1][j], k)); }).join(",");
+      if (rgb !== lastRgb) { lastRgb = rgb; root.style.setProperty("--rgb", rgb); }
     }
     var cur = Math.round(f);
     roll.style.transform = "translateY(" + (-cur) + "em)";

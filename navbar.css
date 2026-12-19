@@ -130,72 +130,127 @@ html[data-theme="light"] .ahnav {
 .ahnav[dir="rtl"] .ahnav-logo,
 .ahnav[dir="rtl"] .ahnav-links .ahnav-link,
 .ahnav[dir="rtl"] .ahnav-language-button { font-family: "IBM Plex Sans Arabic", sans-serif; }
-/* ---- Mobile header (<= 600px only): one compact pill, swipeable links ---- */
+.ahnav-menu { display: none; }
+/* ---- Mobile header (<= 600px only) ----
+   Bar:  [☰ menu]  <AH/>  ............  [theme] [lang]
+   Tapping ☰ drops a panel with all the section links. */
 @media (max-width: 600px) {
-  /* the page itself is wider than the screen (off-canvas cards); clip it so
-     the fixed header is centred on the real viewport, not a stretched one */
+  /* The page is wider than the screen (off-canvas cards); clip it so the
+     fixed header is centred on the real viewport. */
   html,
   body { overflow-x: clip; }
   .ahnav {
+    --ahnav-solid: rgba(14, 20, 44, .985);
     top: max(10px, env(safe-area-inset-top, 0px));
+    direction: ltr; /* menu always on the left, tools always on the right, even in Arabic */
     display: flex;
     flex-wrap: nowrap;
     align-items: center;
-    gap: 4px;
+    gap: 6px;
     width: calc(100% - 20px);
     max-width: 560px;
-    padding: 5px 6px;
+    padding: 6px;
     border-radius: 999px;
-    box-shadow: 0 8px 24px rgba(3, 5, 14, .45), inset 0 1px 0 rgba(255, 255, 255, .06);
+    background: var(--ahnav-solid);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    box-shadow: 0 8px 22px rgba(3, 5, 14, .45), inset 0 1px 0 rgba(255, 255, 255, .06);
     -webkit-tap-highlight-color: transparent;
   }
-  html[data-theme="light"] .ahnav { box-shadow: 0 8px 22px rgba(120, 140, 200, .35), inset 0 1px 0 rgba(255, 255, 255, .8); }
-  .ahnav-logo {
-    padding: 0 6px 0 8px;
-    font-size: 13px;
+  html[data-theme="light"] .ahnav {
+    --ahnav-solid: rgba(243, 247, 255, .985);
+    box-shadow: 0 8px 20px rgba(120, 140, 200, .35), inset 0 1px 0 rgba(255, 255, 255, .85);
   }
-  .ahnav[dir="rtl"] .ahnav-logo { padding: 0 8px 0 6px; }
-  .ahnav-links {
-    flex: 1 1 auto;
-    min-width: 0;
-    gap: 0;
-    padding: 2px 10px;
-    overflow-x: auto;
-    overflow-y: hidden;
-    overscroll-behavior-x: contain;
-    scrollbar-width: none;
-    -webkit-overflow-scrolling: touch;
-    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 12px, #000 calc(100% - 12px), transparent 100%);
-    mask-image: linear-gradient(to right, transparent 0, #000 12px, #000 calc(100% - 12px), transparent 100%);
-  }
-  .ahnav-links::-webkit-scrollbar { display: none; }
-  .ahnav .ahnav-links .ahnav-link {
-    flex: 0 0 auto;
-    padding: 10px 11px;
-    font-size: 12.5px;
-  }
-  .ahnav-indicator::after {
-    bottom: 3px;
-    width: 4px;
-    height: 4px;
-    box-shadow: 0 0 6px var(--ahnav-accent);
-  }
-  .ahnav-tools { gap: 5px; padding-inline-start: 2px; }
+
+  /* hamburger */
+  .ahnav-menu,
   .ahnav #th,
   .ahnav .ahnav-language-button {
-    width: 36px;
-    height: 36px;
+    display: grid;
+    flex: 0 0 auto;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    place-items: center;
+    border: 1px solid var(--ahnav-border);
+    border-radius: 50%;
+    color: var(--ahnav-text);
+    background: var(--ahnav-glass);
     box-shadow: none;
-    font-size: 12.5px;
+    font-size: 13px;
+    cursor: pointer;
+    touch-action: manipulation;
+    transition: color .25s ease, border-color .25s ease, background .25s ease, transform .15s ease;
   }
   .ahnav #th:active,
-  .ahnav .ahnav-language-button:active { box-shadow: none; transform: scale(.92); }
+  .ahnav .ahnav-language-button:active,
+  .ahnav-menu:active { box-shadow: none; transform: scale(.92); }
+  .ahnav-menu { position: relative; }
+  .ahnav-menu span {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 16px;
+    height: 2px;
+    margin: -1px 0 0 -8px;
+    border-radius: 2px;
+    background: currentColor;
+    transition: transform .28s cubic-bezier(.3, .8, .2, 1), opacity .2s ease;
+  }
+  .ahnav-menu span:nth-child(1) { transform: translateY(-5px); }
+  .ahnav-menu span:nth-child(3) { transform: translateY(5px); }
+  .ahnav.is-open .ahnav-menu { color: var(--ahnav-accent); border-color: var(--ahnav-accent); }
+  .ahnav.is-open .ahnav-menu span:nth-child(1) { transform: rotate(45deg); }
+  .ahnav.is-open .ahnav-menu span:nth-child(2) { opacity: 0; transform: scaleX(.2); }
+  .ahnav.is-open .ahnav-menu span:nth-child(3) { transform: rotate(-45deg); }
+
+  .ahnav-logo { padding: 0 6px; font-size: 14px; }
+  .ahnav-tools { display: flex; margin-inline-start: auto; gap: 6px; }
+
+  /* dropdown panel */
+  .ahnav-links {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2px;
+    padding: 10px;
+    border: 1px solid var(--ahnav-border);
+    border-radius: 24px;
+    background: var(--ahnav-solid);
+    box-shadow: 0 16px 36px rgba(3, 5, 14, .5);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-8px) scale(.98);
+    transform-origin: 12% 0;
+    transition: opacity .22s ease, transform .26s cubic-bezier(.3, .8, .2, 1), visibility 0s linear .26s;
+  }
+  html[data-theme="light"] .ahnav-links { box-shadow: 0 16px 32px rgba(120, 140, 200, .4); }
+  .ahnav.is-open .ahnav-links {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: none;
+    transition-delay: 0s;
+  }
+  .ahnav .ahnav-links .ahnav-link {
+    padding: 14px 6px;
+    font-size: 13.5px;
+    text-align: center;
+    touch-action: manipulation;
+  }
+  .ahnav-indicator::after { bottom: 5px; width: 4px; height: 4px; box-shadow: 0 0 6px var(--ahnav-accent); }
 }
 @media (max-width: 360px) {
-  .ahnav-logo { padding: 0 4px 0 6px; font-size: 12px; }
-  .ahnav .ahnav-links .ahnav-link { padding: 10px 9px; }
+  .ahnav { gap: 4px; padding: 5px; }
+  .ahnav-menu,
   .ahnav #th,
-  .ahnav .ahnav-language-button { width: 34px; height: 34px; }
+  .ahnav .ahnav-language-button { width: 36px; height: 36px; }
+  .ahnav .ahnav-links .ahnav-link { font-size: 12.5px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .ahnav,
